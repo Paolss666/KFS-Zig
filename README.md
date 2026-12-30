@@ -1,6 +1,6 @@
 # ZigKFS1
 
-Port en Zig de [KFS-1](../KFS-1) (Kernel From Scratch, premier jalon), initialement écrit en Rust.
+Port en Zig de [KFS-1] (Kernel From Scratch, premier jalon), initialement écrit en Rust.
 
 ## Correspondance Rust -> Zig
 
