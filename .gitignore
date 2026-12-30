@@ -1,0 +1,7 @@
+.zig-cache/
+zig-out/
+sysroot/
+build/
+*.iso
+.idea/
+.DS_Store
